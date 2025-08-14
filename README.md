@@ -3,10 +3,6 @@
 ## Getting Started
 
 1. Clone the repository:
-   ```bash
-   git clone https://github.com/qadrima/myprotes_backend.git
-   cd myprotes_backend
-   ```
 
 2. Update the database connection string in `appsettings.json`:
    ```json
